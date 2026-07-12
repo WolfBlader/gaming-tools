@@ -1,2 +1,0 @@
-#!/bin/sh
-exec "/c/Users/wolfb/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/copilot.bat" "$@"

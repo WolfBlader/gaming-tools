@@ -1,0 +1,8 @@
+# Ignore everything by default
+*
+
+# Keep the GitHub base files and local scripts
+!.gitignore
+!README.md
+!scripts/
+!scripts/**
